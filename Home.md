@@ -1,8 +1,8 @@
-## Using `go-plus`
+### Using `go-plus`
 
 You can install `go-plus` by opening Atom, going to `Preferences` > `Packages`, and searching for `go-plus`. Alternatively, run `apm install go-plus` in your terminal.
 
-## Contributing To `go-plus`
+### Contributing To `go-plus`
 
 * Fork this repository
 * Install the Atom command line tools (`Atom` > `Install Shell Commands`)
