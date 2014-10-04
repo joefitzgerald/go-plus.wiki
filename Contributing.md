@@ -13,7 +13,7 @@ Contributing to `go-plus` is easy. Follow the instructions below, and use Coffee
 * Make the test pass
 * Ensure that tests pass
     * On the command line: `apm test`
-    * In Atom, use the `CTRL` + `ALT` + `CMD` + `⌘` keyboard shortcut
+    * In Atom, use the `CTRL` + `ALT` + `⌘` + `P` keyboard shortcut
 * Commit your changes
 * Publish your feature branch: `git push origin your-feature-branch-name`
 * Go to your Github repo (`https://github.com/yourgithubusername/go-plus`) and create a pull request
