@@ -1,5 +1,3 @@
-## Frequently Asked Questions
-
 ### Autocomplete (gocode)
 
 *Help! The only autocomplete suggestion that I am receiving is `PANIC`...*
